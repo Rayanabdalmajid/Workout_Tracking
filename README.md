@@ -27,6 +27,23 @@ SHEETY_PASSWORD
 Sheet_endpoint
 APP_ID and API_KEY come from your Nutrition and exercise account, and SHEETY_USERNAME, SHEETY_PASSWORD and Sheet_andpoint come from your Sheety project.
 
+### How to set them
+
+**In PyCharm:** open the dropdown next to the Run button, choose **Edit Configurations**, and type the variables into the **Environment variables** box, separated by semicolons with no spaces or quotes:
+
+`APP_ID=your-id;API_KEY=your-key;SHEETY_USERNAME=your-username;SHEETY_PASSWORD=your-password`
+
+**In a terminal (PowerShell):**
+
+```
+$env:APP_ID="your-id"
+$env:API_KEY="your-key"
+$env:SHEETY_USERNAME="your-username"
+$env:SHEETY_PASSWORD="your-password"
+```
+
+Then run the program from that same terminal window.
+
 # Optional 
 these variables you can change them to customize the code to your measurements
 GENDER 
