@@ -14,8 +14,8 @@ HEIGHT = 164
 
 exercise_endpoint = "https://app.100daysofpython.dev/v1/nutrition/natural/exercise"
 sheet_endpoint = os.environ.get("SHEET_ENDPOINT")
-basic = HTTPBasicAuth(username= os.environ.get("USERNAME"),
-                      password= os.environ.get("PASSWORD"))
+basic = HTTPBasicAuth(sheety_username= os.environ.get("SHEETY_USERNAME"),
+                      sheety_password= os.environ.get("SHEETY_PASSWORD"))
 
 headers = {
     "x-app-id": APP_ID,
